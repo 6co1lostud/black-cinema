@@ -1,0 +1,1179 @@
+{
+  "metas": [
+    {
+      "id": "tt0306414",
+      "type": "series",
+      "name": "The Wire",
+      "releaseInfo": "2002",
+      "posterShape": "poster",
+      "imdbRating": "9.3",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_Wire_logo.svg/500px-The_Wire_logo.svg.png",
+      "description": "The Wire is an American crime drama television series created and primarily written by American author and former police reporter David Simon for the cable network HBO. The series premiered on June 2, 2002, and ended on March 9, 2008, comprising 60 episodes over five seasons. The idea for the show started out as a police drama loosely based on the experiences of Simon's writing partner Ed..."
+    },
+    {
+      "id": "tt36095457",
+      "type": "series",
+      "name": "Ithonga",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "imdbRating": "9.2",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "Ithonga is a South African drama series that premiered on Mzansi Magic in March 2025 and produced by Tshedza Pictures. It stars Bonko Khoza as twin brothers whose fates are mysteriously connected."
+    },
+    {
+      "id": "tt18747550",
+      "type": "series",
+      "name": "Shaka iLembe",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "imdbRating": "9.1",
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama"
+      ],
+      "description": "Shaka iLembe is a South African historical drama television series produced by The Bomb Shelter for M-Net's channel, Mzansi Magic, a Multichoice company. The series retells the story of King Shaka of the Zulu Kingdom and his quest to fight for his throne, and it's the most expensive show in South Africa to date."
+    },
+    {
+      "id": "tt37049579",
+      "type": "series",
+      "name": "Inimba",
+      "releaseInfo": "2025",
+      "posterShape": "poster",
+      "imdbRating": "9.0",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Inimba is a South African drama series that airs on Mzansi Magic. Set in Johannesburg, is a compelling story centred on family, motherhood and hidden bonds that shape the lives of its characters."
+    },
+    {
+      "id": "tt7518752",
+      "type": "series",
+      "name": "Jenifa's Diary",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "9.0",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/6/6d/Jenifa%27s_Diary.jpg",
+      "description": "Jenifa's Diary is a Nigerian television comedy series, created by Funke Akindele. The series is part of the Jenifa franchise, based on a naive and funny character of the same name."
+    },
+    {
+      "id": "tt9248932",
+      "type": "series",
+      "name": "Arendsvlei",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "imdbRating": "8.9",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Arendsvlei (lit. 'Eagle Valley') is a South African soap opera. Made by kykNET & Kie, featuring an almost all-Coloured cast and with Afrikaans dialogue, it premiered on 1 October 2018."
+    },
+    {
+      "id": "tt7137906",
+      "type": "series",
+      "name": "When They See Us",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "8.8",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/e2/Title_Screen_for_When_They_See_Us.png",
+      "description": "When They See Us is a 2019 American crime drama television miniseries created, co-written, and directed by Ava DuVernay for Netflix, that premiered in four parts on May 31, 2019. It is based on events of the 1989 Central Park jogger case and explores the lives and families of the five Black and Latino male suspects who were falsely accused then prosecuted on charges related to the rape and..."
+    },
+    {
+      "id": "tt0353049",
+      "type": "series",
+      "name": "Chappelle's Show",
+      "releaseInfo": "2003",
+      "posterShape": "poster",
+      "imdbRating": "8.8",
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/5b/Chappelle_logo.jpg",
+      "description": "Chappelle's Show is an American sketch comedy television series created by comedians Dave Chappelle and Neal Brennan. Chappelle hosted the show and starred in the majority of its sketches."
+    },
+    {
+      "id": "tt5574940",
+      "type": "series",
+      "name": "The New Edition Story",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "imdbRating": "8.8",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "description": "The New Edition Story is an American biographical three-part miniseries about the R&B group New Edition, from their rise to fame as a boy band from the Orchard Park Projects of Roxbury, Massachusetts, to becoming a successful adult act. It was originally broadcast on BET from January 24 through January 26, 2017, becoming the network's first scripted miniseries."
+    },
+    {
+      "id": "tt6612866",
+      "type": "series",
+      "name": "Lockdown",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "imdbRating": "8.8",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/Lockdown_161.png",
+      "description": "Lockdown is a South African prison drama television series created and directed by Mandla Ngcongwane that premiered on 9 January 2017 on Mzansi Magic (televised) and Showmax (streaming) then later moved to 1Magic. The series aired its first season and second season on Mzansi Magic, moved to 1Magic for its third and fourth seasons and later moved back to Mzansi to air the fifth and final season."
+    },
+    {
+      "id": "tt10321842",
+      "type": "series",
+      "name": "The River",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "imdbRating": "8.7",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/44/The_River_Season_4_poster.jpg",
+      "description": "The River is a South African television drama series created by Phathutshedzo Makwarela and Gwydion Beynon. An M-Net production by Tshedza Pictures for DStv's general-entertainment subscription channel 1Magic, it is available for streaming on Naspers' Showmax."
+    },
+    {
+      "id": "tt4288182",
+      "type": "series",
+      "name": "Atlanta",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "8.6",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/0/04/Atlanta_Title_Card.png",
+      "description": "Atlanta is an American surrealist comedy-drama television series created by Donald Glover for FX. The series follows college dropout and music manager Earnest \"Earn\" Marks (Glover) and rapper Alfred \"Paper Boi\" Miles (Brian Tyree Henry) as they navigate a strange, apparently otherworldly Atlanta hip hop scene. Atlanta also stars LaKeith Stanfield as Darius, Earn and Alfred's eccentric friend,..."
+    },
+    {
+      "id": "tt7562112",
+      "type": "series",
+      "name": "Pose",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/0e/PoseTitleScreen.png",
+      "description": "Pose (stylized in all caps) is an American drama television series about New York City's ball culture, an LGBTQ subculture in the African-American and Latino communities, between 1987 and 1998. Featured characters are dancers and models, who compete for trophies and recognition in this underground culture and who support one another in a network of chosen families known as Houses."
+    },
+    {
+      "id": "tt35048672",
+      "type": "series",
+      "name": "Seven Doors",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "imdbRating": "8.6",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/4c/Seven_Doors_%282024_series%29.jpg",
+      "description": "Seven Doors is a Nigerian drama television limited series created by Femi Adebayo for the streaming platform Netflix. Set in Ilara, Ondo State, the series explores 18th- and 19th-century Nigeria and serves as the directorial debut of actor and producer Femi Adebayo."
+    },
+    {
+      "id": "tt6439752",
+      "type": "series",
+      "name": "Snowfall",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "imdbRating": "8.5",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/7/78/Snowfalltitlecard.jpg",
+      "description": "Snowfall is an American crime drama television series, created by John Singleton, Eric Amadio, and Dave Andron for FX. The series premiered on July 5, 2017, and concluded on April 19, 2023, after six seasons consisting of 60 episodes. Featuring an ensemble cast, the series follows the lives of an African American crime family, led by budding drug dealer Franklin Saint (portrayed by Damson..."
+    },
+    {
+      "id": "tt0373732",
+      "type": "series",
+      "name": "The Boondocks",
+      "releaseInfo": "2005",
+      "posterShape": "poster",
+      "imdbRating": "8.5",
+      "genres": [
+        "Action",
+        "Animation",
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/The_Boondocks.png",
+      "description": "The Boondocks is an American adult animated black sitcom created by Aaron McGruder for Cartoon Network's late-night programming block Adult Swim, based on his manga-influenced comic strip of the same name. The series focuses on a Black American family, the Freemans, and their experiences in the fictional, predominantly white suburb of Woodcrest."
+    },
+    {
+      "id": "tt0085075",
+      "type": "series",
+      "name": "Reading Rainbow",
+      "releaseInfo": "1983",
+      "posterShape": "poster",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Reading_Rainbow_%28logo%29.png",
+      "description": "Reading Rainbow is an American educational children's television series designed to encourage a love of books and reading. The original series aired on PBS and PBS Kids from July 11, 1983 to November 10, 2006, with each episode based on a featured children's book, which is discovered through a number of on-location segments or stories."
+    },
+    {
+      "id": "tt17044662",
+      "type": "series",
+      "name": "Single Kiasi",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "imdbRating": "8.5",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Single_Kiasi_Season_4_KV.png/500px-Single_Kiasi_Season_4_KV.png",
+      "description": "Single Kiasi is a Kenyan drama series produced by Insginia Productions for African streamer, Showmax. Gathoni Mutua, Faith Kibathi and RHON star Minne Kariuki play the female leads."
+    },
+    {
+      "id": "tt1474684",
+      "type": "series",
+      "name": "Luther",
+      "releaseInfo": "2010",
+      "posterShape": "poster",
+      "imdbRating": "8.4",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/eb/LutherTitleScreen.png",
+      "description": "Luther is a British psychological crime thriller television series starring Idris Elba as DCI John Luther and Ruth Wilson as Alice Morgan, written by Neil Cross. The detective Luther must make cases against criminals while the murderer Morgan has a complicated relationship with him."
+    },
+    {
+      "id": "tt1830379",
+      "type": "series",
+      "name": "Top Boy",
+      "releaseInfo": "2011",
+      "posterShape": "poster",
+      "imdbRating": "8.4",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/b/be/Top_Boy_title_card.PNG",
+      "description": "Top Boy is a British crime drama thriller television series created and written by Ronan Bennett. The series is set on the fictional Summerhouse estate in the London Borough of Hackney."
+    },
+    {
+      "id": "tt0075572",
+      "type": "series",
+      "name": "Roots",
+      "releaseInfo": "1977",
+      "posterShape": "poster",
+      "imdbRating": "8.4",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Roots_ABC_1977.jpg/500px-Roots_ABC_1977.jpg",
+      "description": "Roots is a 1977 American television miniseries based on Alex Haley's 1976 novel Roots: The Saga of an American Family, set during and after the era of slavery in the United States. The series first aired on ABC in January 1977 over eight consecutive nights."
+    },
+    {
+      "id": "tt0164292",
+      "type": "series",
+      "name": "The Temptations",
+      "releaseInfo": "1998",
+      "posterShape": "poster",
+      "imdbRating": "8.4",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/The_Temptations_%28miniseries%29.jpg",
+      "description": "The Temptations is a four-hour television miniseries broadcast in two-hour halves on NBC, based upon the history of one of Motown's longest-lived acts, The Temptations. Executive produced by former Motown executive Suzanne de Passe, produced by Otis Williams and Temptations manager Shelley Berger, and based upon Williams\u2019 Temptations autobiography, the miniseries was originally broadcast on..."
+    },
+    {
+      "id": "tt1869138",
+      "type": "series",
+      "name": "The Wild",
+      "releaseInfo": "2011",
+      "posterShape": "poster",
+      "imdbRating": "8.4",
+      "genres": [
+        "Drama"
+      ],
+      "description": "The Wild is a South African television soap opera created and executive produced by Rohan Dickson, Richard Nosworthy and Bronwyn Berry. It is an M-Net original series produced for M-Net by its in-house production company Magic Factory, and stars Shona Ferguson, Connie Ferguson, Tumisho Masha, Gail Mabalane, Ian Roberts, James Alexander, Tyrone Keogh and Clementine Mosimane, amongst others."
+    },
+    {
+      "id": "tt1981558",
+      "type": "series",
+      "name": "Key and Peele",
+      "releaseInfo": "2012",
+      "posterShape": "poster",
+      "imdbRating": "8.3",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/7/74/Key_%26_Peele.jpg",
+      "description": "Key & Peele (abbreviated K&P) is an American sketch comedy television series that ran from 2012 to 2015. It was created by Keegan-Michael Key and Jordan Peele for Comedy Central; both had previously worked on Mad TV. Each episode of the show consists mainly of several pretaped skits starring the two actors performing as a double act."
+    },
+    {
+      "id": "tt14337178",
+      "type": "series",
+      "name": "Crime and Justice",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "imdbRating": "8.3",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Crime_and_Justice_%28Kenya_TV_series%29.jpg",
+      "description": "Crime and Justice (released on Canal+ as Crime et Justice: Nairobi) is a 2021 Kenyan Showmax Original mystery crime drama television series produced by Showmax and Canal+, starring Alfred Munyua, Sarah Hassan, Maqbul Mohammed, Paul Ogola, and Brian Ogola."
+    },
+    {
+      "id": "tt1663860",
+      "type": "series",
+      "name": "The XYZ Show",
+      "releaseInfo": "2009",
+      "posterShape": "poster",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "News"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/45/XYZ_Show_Logo.png",
+      "description": "The XYZ Show is a Kenyan satirical puppet show."
+    },
+    {
+      "id": "tt14218830",
+      "type": "series",
+      "name": "Abbott Elementary",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Abbott_Elementary_logo.svg/500px-Abbott_Elementary_logo.svg.png",
+      "description": "Abbott Elementary is an American mockumentary sitcom television series created by Quinta Brunson for ABC. It stars Brunson as Janine Teagues, a perpetually optimistic second-grade teacher at the underfunded Abbott Elementary, a fictional predominantly black public school in West Philadelphia. The ensemble cast includes Tyler James Williams, Janelle James, Lisa Ann Walter, Chris Perfetti,..."
+    },
+    {
+      "id": "tt4592410",
+      "type": "series",
+      "name": "The Get Down",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Music",
+        "Musical"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/The_Get_Down.png/500px-The_Get_Down.png",
+      "description": "The Get Down is an American musical drama television series created by Baz Luhrmann and Stephen Adly Guirgis. The series debuted on Netflix on August 12, 2016, and was cancelled after one season."
+    },
+    {
+      "id": "tt0098830",
+      "type": "series",
+      "name": "In Living Color",
+      "releaseInfo": "1990",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Comedy",
+        "Music"
+      ],
+      "description": "In Living Color is an American sketch comedy television series that originally ran on Fox from April 15, 1990, to May 19, 1994. Keenen Ivory Wayans created, wrote and starred in the program."
+    },
+    {
+      "id": "tt9113406",
+      "type": "series",
+      "name": "Wu-Tang: An American Saga",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/f/fa/WuTangPoster.png",
+      "description": "Wu-Tang: An American Saga is an American biographical drama television series created by RZA and Alex Tse which premiered on September 4, 2019, on Hulu. The show portrays a fictionalized account of the formation of the Wu-Tang Clan."
+    },
+    {
+      "id": "tt9272514",
+      "type": "series",
+      "name": "South Side",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/b/b8/South_Side_season_2.jpg",
+      "description": "South Side is an American sitcom created by Bashir Salahuddin and Diallo Riddle. Filmed and set in the Englewood area of Chicago, it follows two friends (portrayed by Sultan Salahuddin and Kareme Young) who recently graduated from community college and are seeking business success while working at a rent-to-own shop."
+    },
+    {
+      "id": "tt10202268",
+      "type": "series",
+      "name": "Sons of the Caliphate",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Sons of the Caliphate is a Nigerian political thriller drama television series created and produced by Dimbo Atiya, directed by Kenneth Gyang and executive produced by Mo Abudu of the Ebonylife TV. It originally aired on Ebonylife TV for two season from 13 October 2016 to 6 February 2018. Season two had a global airing exclusively on Netflix."
+    },
+    {
+      "id": "tt2389428",
+      "type": "series",
+      "name": "Tinsel",
+      "releaseInfo": "2008",
+      "posterShape": "poster",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Tinsel_title_screen.jpg",
+      "description": "Tinsel is a Nigerian soap opera that began airing in August 2008. On 23 May 2013, the show's 1000th episode aired."
+    },
+    {
+      "id": "tt7049682",
+      "type": "series",
+      "name": "Watchmen",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Watchmen_TV_series_logo.jpg/500px-Watchmen_TV_series_logo.jpg",
+      "description": "Watchmen is a 2019 American superhero limited series created by Damon Lindelof for HBO. The series is written as a sequel to the 1986 DC Comics series Watchmen, created by Alan Moore and Dave Gibbons. Its ensemble cast includes Regina King, Don Johnson, Tim Blake Nelson, Yahya Abdul-Mateen II, Andrew Howard, Jacob Ming-Trent, Tom Mison, Sara Vickers, Dylan Schombing, Louis Gossett Jr."
+    },
+    {
+      "id": "tt3281796",
+      "type": "series",
+      "name": "Power",
+      "releaseInfo": "2014",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/82-822817_power-photo-gallery-power-tv-show-logo.png/500px-82-822817_power-photo-gallery-power-tv-show-logo.png",
+      "description": "Power is an American crime drama television series created and produced by Courtney A. Kemp in collaboration with Curtis \"50 Cent\" Jackson. It aired on the Starz network from June 7, 2014 to February 9, 2020."
+    },
+    {
+      "id": "tt8080122",
+      "type": "series",
+      "name": "Godfather of Harlem",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/d/db/Godfather_of_Harlem_logo.jpg",
+      "description": "Godfather of Harlem is an American crime drama television series that premiered on September 29, 2019, on Epix. The series is created by Chris Brancato and Paul Eckstein, and stars Forest Whitaker as 1960s New York City gangster Bumpy Johnson."
+    },
+    {
+      "id": "tt5024912",
+      "type": "series",
+      "name": "Insecure",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Insecure-logo-s4.png/500px-Insecure-logo-s4.png",
+      "description": "Insecure is an American comedy-drama television series created by Issa Rae and Larry Wilmore, and is partially based on Rae's acclaimed web series Awkward Black Girl. The series is about the awkward experiences of a contemporary African-American woman."
+    },
+    {
+      "id": "tt11761194",
+      "type": "series",
+      "name": "Power Book IV: Force",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Power Book IV: Force, or simply Force is an American crime drama television series created by Robert Munic that premiered on February 6, 2022, on Starz. The series is a sequel and third spin-off to Power created by Courtney A. Kemp."
+    },
+    {
+      "id": "tt1608383",
+      "type": "series",
+      "name": "Black Dynamite",
+      "releaseInfo": "2011",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/ed/Black_Dynamite.png",
+      "description": "Black Dynamite is an American adult animated blaxploitation comedy television series developed by Carl Jones for Cartoon Network's late-night programming block Adult Swim. It is based on Ars Nova's 2009 film of same name, although the series follows an alternate continuity."
+    },
+    {
+      "id": "tt5960322",
+      "type": "series",
+      "name": "The Ms. Pat Show",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The Ms. Pat Show is an American television sitcom created by Jordan E. Cooper and Patricia \"Ms."
+    },
+    {
+      "id": "tt0108723",
+      "type": "series",
+      "name": "Chef!",
+      "releaseInfo": "1993",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/c/ca/Chef_titles.jpg",
+      "description": "Chef! is a British sitcom starring Lenny Henry that aired as twenty episodes over three series from 28 January 1993 to 30 December 1996 on the BBC. The show was created and primarily written by Peter Tilbury based on an idea from Lenny Henry and produced for the BBC by Henry's production company, Crucial Films."
+    },
+    {
+      "id": "tt0108871",
+      "type": "series",
+      "name": "My Brother and Me",
+      "releaseInfo": "1994",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/1/1b/My_Brother_and_Me_TV_Show_Title_Card.JPG",
+      "description": "My Brother and Me is an American sitcom that originally aired on Nickelodeon, created by Ilunga Adell and Calvin Brown Jr. It premiered on October 15, 1994, replacing The Adventures of Pete & Pete at once, and ended on February 2, 1995, with a total of 13 episodes over the course of one season and production on the series wrapped in August 1994."
+    },
+    {
+      "id": "tt31182834",
+      "type": "series",
+      "name": "Youngins",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/60/Youngins_cover.jpg/500px-Youngins_cover.jpg",
+      "description": "Youngins is a South African teen drama telenovela developed by Tshedza Pictures for Showmax starring Ayakha Ntunja, Toka Mtabane, Thabiso Ramotshela, Tshepo Matlala, and Tabile Tau. Set in Johannesburg, Gauteng, and Soweto, the series follows a scholarship student fleeing a dark family secret in KZN who finds her new life at an elite Johannesburg boarding school torn apart by a forbidden..."
+    },
+    {
+      "id": "tt8320472",
+      "type": "series",
+      "name": "Before 30",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/f/fc/Before_30_poster.jpg",
+      "description": "Before 30, also known as B430, is a Nigerian television drama series directed by Bodunrin 'BB' Sasore and starring Damilola Adegbite, OC Ukeje, Beverly Naya, Meg Otanwa and Anee Icha. The show, which is sponsored by Airtel and shot in Lagos, started airing on DStv's Africa Magic on 29 March 2015."
+    },
+    {
+      "id": "tt11204260",
+      "type": "series",
+      "name": "I May Destroy You",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/b/b0/I_May_Destroy_You_intertitle.png",
+      "description": "I May Destroy You is a British black comedy drama television series created, written, co-directed, and executive produced by Michaela Coel for BBC One and HBO. The series is set in London with a predominantly Black British cast. Coel stars as Arabella, a young writer in the public eye who seeks to rebuild her life after being raped, with co-stars Weruche Opia as Terry and Paapa Essiedu as..."
+    },
+    {
+      "id": "tt0118475",
+      "type": "series",
+      "name": "Spawn",
+      "releaseInfo": "1997",
+      "posterShape": "poster",
+      "imdbRating": "8.0",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Todd_McFarlane%27s_Spawn_%28HBO_Animation%29_logo.svg/500px-Todd_McFarlane%27s_Spawn_%28HBO_Animation%29_logo.svg.png",
+      "description": "Todd McFarlane's Spawn, also known as Spawn: The Animated Series or simply Spawn, is an American adult animated superhero horror television series that aired on HBO from 1997 through 1999 and reran on Cartoon Network's Toonami programming block in Japan. It is the first of two adult animated series (alongside Spicy City) to have premiered on HBO in 1997."
+    },
+    {
+      "id": "tt0098800",
+      "type": "series",
+      "name": "The Fresh Prince of Bel-Air",
+      "releaseInfo": "1990",
+      "posterShape": "poster",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "The Fresh Prince of Bel-Air is an American television sitcom created by Andy and Susan Borowitz that aired on NBC from September 10, 1990, to May 20, 1996. The series stars Will Smith as a fictionalized version of himself, a street-smart teenager born and raised in West Philadelphia who is sent to live with his wealthy uncle and aunt in Bel-Air, Los Angeles, where his lifestyle often clashes..."
+    },
+    {
+      "id": "tt0068128",
+      "type": "series",
+      "name": "Sanford and Son",
+      "releaseInfo": "1972",
+      "posterShape": "poster",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sanford_and_son_logo.png/500px-Sanford_and_son_logo.png",
+      "description": "Sanford and Son is an American sitcom television series that was produced by Tandem Productions and aired on NBC from January 14, 1972, to March 25, 1977. It was based on the British sitcom Steptoe and Son, which initially aired on BBC1, in the United Kingdom, from 1962 to 1974."
+    },
+    {
+      "id": "tt3315386",
+      "type": "series",
+      "name": "Roots",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "7.9",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/8/85/Roots2016PromotionalPoster.jpg",
+      "description": "Roots is a 2016 American miniseries and a remake of the 1977 miniseries with the same name, based on Alex Haley's 1976 novel, Roots: The Saga of an American Family, which follows an 18th-century Mandinka man who is enslaved and shipped from The Gambia to the Colony of Virginia, and his descendants. It first aired on May 30, 2016, and stars Malachi Kirby, Forest Whitaker, Anna Paquin, Laurence..."
+    },
+    {
+      "id": "tt0133299",
+      "type": "series",
+      "name": "Desmond's",
+      "releaseInfo": "1989",
+      "posterShape": "poster",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/40/Desmonds_titles.jpg",
+      "description": "Desmond's is a British television sitcom broadcast by Channel 4 from 5 January 1989 to 19 December 1994. Conceived and co-written by Trix Worrell, and produced by Charlie Hanson and Humphrey Barclay, Desmond's stars Norman Beaton as barber Desmond Ambrose, whose shop is a gathering place for an assortment of local characters."
+    },
+    {
+      "id": "tt0115231",
+      "type": "series",
+      "name": "Kenan & Kel",
+      "releaseInfo": "1996",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kenan_and_kel_logo.png/500px-Kenan_and_kel_logo.png",
+      "description": "Kenan & Kel is an American sitcom created by Kim Bass that originally aired on Nickelodeon from August 17, 1996, to January 14, 2001. Set in Chicago, the series follows mischievous Kenan Rockmore (Kenan Thompson) and his happy-go-lucky best friend Kel Kimble (Kel Mitchell), who get involved with zany hijinks on a number of misadventures due to the former's far-fetched plans and the latter's..."
+    },
+    {
+      "id": "tt13820498",
+      "type": "series",
+      "name": "The Last Days of Ptolemy Grey",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/6/61/The_Last_Days_of_Ptolemy_Grey_TV_poster.png",
+      "description": "The Last Days of Ptolemy Grey is an American drama miniseries created by Walter Mosley for Apple TV+. Based on the 2010 novel by Mosley, the series stars Samuel L. Jackson, Dominique Fishback, Cynthia McWilliams, Damon Gupton, and Marsha Stephanie Blake."
+    },
+    {
+      "id": "tt0106056",
+      "type": "series",
+      "name": "Living Single",
+      "releaseInfo": "1993",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Living_Single_%28Warner_Bros._Television_sitcom%29_logo.svg/500px-Living_Single_%28Warner_Bros._Television_sitcom%29_logo.svg.png",
+      "description": "Living Single is an American television sitcom created by Yvette Denise Lee, which aired on Fox from August 22, 1993, to January 1, 1998, lasting five seasons. The show centers on the lives of six New York City friends who share personal and professional experiences while living in a Brooklyn brownstone."
+    },
+    {
+      "id": "tt4419214",
+      "type": "series",
+      "name": "Queen Sugar",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/3f/Queen_Sugar_Title_Card.jpg",
+      "description": "Queen Sugar is an American drama television series created and executive produced by Ava DuVernay, with Oprah Winfrey serving as an executive producer. DuVernay also directed the first two episodes."
+    },
+    {
+      "id": "tt0078678",
+      "type": "series",
+      "name": "Roots: The Next Generations",
+      "releaseInfo": "1979",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/0c/RootsNextGen.jpg",
+      "description": "Roots: The Next Generations is an American television miniseries based on the last seven chapters of Alex Haley's 1976 novel Roots: The Saga of an American Family. First aired on ABC in February 1979, it is a sequel to the 1977 Roots miniseries, tracing the lives of Kunta Kinte's descendants in Henning, Tennessee, from 1882 to 1967."
+    },
+    {
+      "id": "tt1495950",
+      "type": "series",
+      "name": "The Book of Negroes",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/46/The_Book_of_Negroes_poster.png",
+      "description": "The Book of Negroes is a 2015 Canadian historical drama television miniseries directed by Clement Virgo, adapted by Virgo and Lawrence Hill from the latter\u2019s 2007 novel of the same name. It stars Aunjanue Ellis-Taylor, Lyriq Bent, Cuba Gooding Jr., Louis Gossett Jr., Ben Chaplin, Allan Hawco, Greg Bryk, and Jane Alexander."
+    },
+    {
+      "id": "tt0775374",
+      "type": "series",
+      "name": "Lincoln Heights",
+      "releaseInfo": "2006",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "Lincoln Heights is an American family drama television series that premiered January 8, 2007, on the ABC Family network with 13 episodes ordered for the first season. It was approved for a second season, which premiered September 4, 2007."
+    },
+    {
+      "id": "tt27982433",
+      "type": "series",
+      "name": "Diarra from Detroit",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/3d/Diarra_from_Detroit.jpeg",
+      "description": "Diarra from Detroit is an American mystery dark comedy drama television series created by Diarra Kilpatrick and executive produced by Kilpatrick and Kenya Barris. The series stars Kilpatrick as a divorced schoolteacher who believes that she has been ghosted by her rebound Tinder date."
+    },
+    {
+      "id": "tt5172362",
+      "type": "series",
+      "name": "Desperate Housewives: Africa",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "7.8",
+      "genres": [
+        "Comedy",
+        "Mystery"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/2/2f/Deperate_Housewives_Africa_title_card.jpg",
+      "description": "Desperate Housewives Africa, also known as Desperate HWA, is a Nigerian comedy-drama-mystery television series Pan-African version of the American television series, Desperate Housewives created by Marc Cherry and produced by ABC Studios, that premiered on Ebony Life TV on 30 April 2015. The show features an ensemble cast, which includes: Joseph Benjamin, Kehinde Bankole, Omotu Bissong, Nini..."
+    },
+    {
+      "id": "tt5097050",
+      "type": "series",
+      "name": "Chewing Gum",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Chewing_Gum_Title.png/500px-Chewing_Gum_Title.png",
+      "description": "Chewing Gum is a British television sitcom created and written by Michaela Coel, based on her 2012 play Chewing Gum Dreams. It stars Coel as 24-year-old shop assistant Tracey Gordon, a restricted, religious virgin, who wants to have sex and learn more about the world."
+    },
+    {
+      "id": "tt11761176",
+      "type": "series",
+      "name": "Power Book III: Raising Kanan",
+      "releaseInfo": "2021",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/TT_PowerBook3CompleteFirstSeasonDVDWrp.png/500px-TT_PowerBook3CompleteFirstSeasonDVDWrp.png",
+      "description": "Power Book III: Raising Kanan, or simply Raising Kanan, is an American crime drama television series created by Sascha Penn that premiered on July 18, 2021, on Starz. It is a standalone prequel, and the second spin-off, to Power."
+    },
+    {
+      "id": "tt2608368",
+      "type": "series",
+      "name": "Real Husbands of Hollywood",
+      "releaseInfo": "2013",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/3e/Real_Husbands_of_Hollywood.jpg",
+      "description": "Real Husbands of Hollywood (abbreviated RHOH) is an American reality television parody that originally aired on BET from January 15, 2013, to December 13, 2016. A revival series produced for streaming service BET+ premiered on February 10, 2022."
+    },
+    {
+      "id": "tt4307902",
+      "type": "series",
+      "name": "The Carmichael Show",
+      "releaseInfo": "2015",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/The_Carmichael_Show_title.png",
+      "description": "The Carmichael Show is an American sitcom television series created by Nicholas Stoller, Jerrod Carmichael, Ari Katcher, and Willie Hunter that aired on NBC from August 26, 2015, until August 9, 2017. Starring Carmichael, it follows a fictional version of his family."
+    },
+    {
+      "id": "tt0478079",
+      "type": "series",
+      "name": "Noah's Arc",
+      "releaseInfo": "2005",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/d/dd/NoahsArc-2ndseason.png",
+      "description": "Noah's Arc is an American cable television comedy-drama series that aired for two seasons on the Logo network from October 19, 2005 to October 4, 2006. The show centered on the lives of four African-American gay friends who share personal and professional experiences while living in Los Angeles."
+    },
+    {
+      "id": "tt0248655",
+      "type": "series",
+      "name": "Soul Food",
+      "releaseInfo": "2000",
+      "posterShape": "poster",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/08/Soul_Food_TV_series.png",
+      "description": "Soul Food is an American drama television series that aired on Showtime from June 28, 2000, to May 26, 2004. Developed for television by Felicia D. Henderson, the series was an adaptation of George Tillman Jr.'s 1997 film of the same name, which was based on his childhood experiences growing up in Chicago."
+    },
+    {
+      "id": "tt0460637",
+      "type": "series",
+      "name": "Everybody Hates Chris",
+      "releaseInfo": "2005",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Everybodyhateschrislogo.svg/500px-Everybodyhateschrislogo.svg.png",
+      "description": "Everybody Hates Chris is an American semi-autobiographical and comedy of manners sitcom created by Chris Rock and Ali LeRoi that originally aired on UPN from 2005 to 2006, and then on The CW until 2009. The series is based loosely on Rock's personal experiences as a teenager living in Bedford\u2013Stuyvesant, Brooklyn, New York City from 1982 to 1987."
+    },
+    {
+      "id": "tt7713450",
+      "type": "series",
+      "name": "Craig of the Creek",
+      "releaseInfo": "2017",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/Craig_of_the_Creek_title_card.png",
+      "description": "Craig of the Creek is an American animated sitcom created by Matt Burnett and Ben Levin for Cartoon Network. The show's pilot episode debuted directly on December 1, 2017."
+    },
+    {
+      "id": "tt2345481",
+      "type": "series",
+      "name": "Being Mary Jane",
+      "releaseInfo": "2013",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Being_Mary_Jane_logo.png/500px-Being_Mary_Jane_logo.png",
+      "description": "Being Mary Jane is an American drama television series created by Mara Brock Akil and starring Gabrielle Union. The pilot aired on July 2, 2013, as an hour-long television film across a 90-minute timeslot, before resuming as a weekly series on January 7, 2014, on BET. The series follows the professional and personal life of successful TV news anchor Mary Jane Paul, who lives in Atlanta and New..."
+    },
+    {
+      "id": "tt0104541",
+      "type": "series",
+      "name": "The Jacksons: An American Dream",
+      "releaseInfo": "1992",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/TheJacksons-AnAmericanDreamDVD.jpg",
+      "description": "The Jacksons: An American Dream is an American five-hour miniseries broadcast in two halves on ABC and originally broadcast on November 15 through November 18, 1992. It spans five decades, beginning with the rise of the Jackson family, one of the most successful musical families in show business, from a midwestern steel town to the early and successful years of the popular Motown group the..."
+    },
+    {
+      "id": "tt0105937",
+      "type": "series",
+      "name": "Queen",
+      "releaseInfo": "1993",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/01/QueenVHSCover.jpg",
+      "description": "Alex Haley's Queen (also known as Queen) is a 1993 American television miniseries that aired in three installments on February 14, 16, and 18 on CBS. The miniseries is an adaptation of the 1993 novel Queen: The Story of an American Family, by Alex Haley and David Stevens. The novel is based on the life of Queen Jackson Haley, Haley's paternal grandmother."
+    },
+    {
+      "id": "tt1691407",
+      "type": "series",
+      "name": "Tinga Tinga Tales",
+      "releaseInfo": "2010",
+      "posterShape": "poster",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animation",
+        "Family"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/7/75/Tinga_Tinga_Tales.png",
+      "description": "Tinga Tinga Tales is an animated children's television series based on African folk tales and aimed generally at 4 to 6-year-olds that ran for two seasons (2011\u20132012). It was commissioned by the BBC for its CBeebies channel."
+    },
+    {
+      "id": "tt10732104",
+      "type": "series",
+      "name": "Power Book II: Ghost",
+      "releaseInfo": "2020",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Power-Book-II-Ghost-logo-Starz.webp/500px-Power-Book-II-Ghost-logo-Starz.webp",
+      "description": "Power Book II: Ghost, or simply Ghost is an American crime drama television series created by Courtney A. Kemp, that aired from September 6, 2020, to October 4, 2024 on Starz. The series is both a direct sequel and spin-off to Power."
+    },
+    {
+      "id": "tt0103488",
+      "type": "series",
+      "name": "Martin",
+      "releaseInfo": "1992",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Martin_TV_Show_logo.svg/500px-Martin_TV_Show_logo.svg.png",
+      "description": "Martin is an American television sitcom that aired for five seasons on Fox from August 27, 1992, to May 1, 1997. The show stars comedian Martin Lawrence as the titular character."
+    },
+    {
+      "id": "tt0072519",
+      "type": "series",
+      "name": "The Jeffersons",
+      "releaseInfo": "1975",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_Jeffersons_title.svg/500px-The_Jeffersons_title.svg.png",
+      "description": "The Jeffersons is an American sitcom television series created by Norman Lear, which aired on CBS from January 18, 1975, to July 2, 1985, lasting eleven seasons and 253 total episodes. Starring Isabel Sanford and Sherman Hemsley, the show revolved around a prosperous African-American couple who live in a high-rise apartment in Manhattan, New York City."
+    },
+    {
+      "id": "tt6294706",
+      "type": "series",
+      "name": "The Chi",
+      "releaseInfo": "2018",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/The_Chi_logo.svg/500px-The_Chi_logo.svg.png",
+      "description": "The Chi ( SHY) is an American drama television series created by Lena Waithe about life in a neighborhood on the South Side of Chicago. In May 2024, the series was renewed for a seventh season; which premiered on May 18, 2025."
+    },
+    {
+      "id": "tt0070991",
+      "type": "series",
+      "name": "Good Times",
+      "releaseInfo": "1974",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/5/51/Good_Times_Title_Screen.jpg",
+      "description": "Good Times is an American television sitcom that aired for six seasons on CBS, from February 8, 1974, to August 1, 1979. Created by Eric Monte and Mike Evans and developed by executive producer Norman Lear, it was television's first African-American two-parent family sitcom."
+    },
+    {
+      "id": "tt17361756",
+      "type": "series",
+      "name": "Survival of the Thickest",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/af/Survival_of_the_Thickest_logo.png",
+      "description": "Survival of the Thickest is a comedy-drama television series co-created by Michelle Buteau and Danielle Sanchez Witzel for Netflix, based on a memoir of the same name. The series stars Buteau as a woman attempting to rebuild her life after a breakup."
+    },
+    {
+      "id": "tt4971144",
+      "type": "series",
+      "name": "Greenleaf",
+      "releaseInfo": "2016",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f7/Greenleaf_logo.png/500px-Greenleaf_logo.png",
+      "description": "Greenleaf is an American drama television series created by Craig Wright, and executive produced by Oprah Winfrey and Lionsgate Television. Clement Virgo also serves as an executive producer and director."
+    },
+    {
+      "id": "tt0247102",
+      "type": "series",
+      "name": "Girlfriends",
+      "releaseInfo": "2000",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Girlfriends is an American sitcom television series created by Mara Brock Akil that premiered on UPN on September 11, 2000, where it aired for its first six seasons until May 8, 2006. On October 1, 2006, it moved to The CW, a new network formed by the merger of UPN and The WB, where it aired for two more seasons before being cancelled on February 11, 2008."
+    },
+    {
+      "id": "tt9698520",
+      "type": "series",
+      "name": "A Black Lady Sketch Show",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/7/79/A_Black_Lady_Sketch_Show_title_screen.jpg",
+      "description": "A Black Lady Sketch Show is an American sketch comedy television series created by Robin Thede for HBO. The show consists of comedy sketches performed by a main cast of Black women, consisting of producer and creator Thede, Gabrielle Dennis, and Skye Townsend. Alumni cast members include Quinta Brunson, Laci Mosley, and Ashley Nicole Black."
+    },
+    {
+      "id": "tt0101184",
+      "type": "series",
+      "name": "Roc",
+      "releaseInfo": "1991",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/3/3b/Roc_Ella_Joyce_Charles_S_Dutton.jpg",
+      "description": "Roc is an American television sitcom created by Stan Daniels that aired on Fox from August 25, 1991, to May 10, 1994. The series stars Charles S. Dutton as Baltimore garbage collector Roc Emerson and Ella Joyce as his wife Eleanor, a nurse."
+    },
+    {
+      "id": "tt7546362",
+      "type": "series",
+      "name": "First Wives Club",
+      "releaseInfo": "2019",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "First Wives Club is an American comedy television series based on the 1996 film of the same name written by Robert Harling; it premiered on September 19, 2019 on BET+. The series was renewed for a second season on November 26, 2019, premiering on July 15, 2021."
+    },
+    {
+      "id": "tt10774460",
+      "type": "series",
+      "name": "Women of the Movement",
+      "releaseInfo": "2022",
+      "posterShape": "poster",
+      "imdbRating": "7.5",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "description": "Women of the Movement is an American historical drama miniseries that premiered on ABC on January 6, 2022. Created by Marissa Jo Cerar, the series centers on Mamie Till-Mobley, played by Adrienne Warren, who devoted her life to seeking justice for her murdered son Emmett, played by Cedric Joe."
+    },
+    {
+      "id": "tt13623772",
+      "type": "series",
+      "name": "Iw\u00e1j\u00fa",
+      "releaseInfo": "2024",
+      "posterShape": "poster",
+      "imdbRating": "7.1",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/0/00/Iw%C3%A1j%C3%BA.png",
+      "description": "Iw\u00e1j\u00fa (pronounced [\u012b.w\u00e1.d\u0361\u0292\u00fa]) is an animated science fiction miniseries produced by Walt Disney Animation Studios and the Pan-African British-based entertainment company Kugali Media for the streaming service Disney+. It was written by Olufikayo Adeola and Halima Hudson from a story by Adeola, Hamid Ibrahim, and Toluwalakin Olowofoyeku and directed by Adeola, and is the first \"original..."
+    },
+    {
+      "id": "tt14866860",
+      "type": "series",
+      "name": "Kizazi Moto: Generation Fire",
+      "releaseInfo": "2023",
+      "posterShape": "poster",
+      "imdbRating": "6.9",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Animation"
+      ],
+      "poster": "https://upload.wikimedia.org/wikipedia/en/6/66/Kizazi_Moto_%28Generation_Fire%29_poster_art.jpg",
+      "description": "Kizazi Moto: Generation Fire is a pan-African animated anthology television series produced by South African animation studio Triggerfish. It premiered on July 5, 2023, on Disney+."
+    }
+  ]
+}
