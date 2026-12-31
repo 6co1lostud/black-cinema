@@ -1,0 +1,28 @@
+{
+  "id": "community.blackcinema",
+  "version": "1.0.0",
+  "name": "Black Cinema",
+  "description": "Black cinema catalogs for Nuvio/Stremio: movies and TV shows starring mostly Black people and/or directed, produced or written by Black people, including African and African-American titles. Catalog only; streams come from your other add-ons.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "black-cinema",
+      "name": "Black Cinema \u2014 Movies"
+    },
+    {
+      "type": "series",
+      "id": "black-cinema-series",
+      "name": "Black Cinema \u2014 TV Shows"
+    }
+  ],
+  "idPrefixes": [
+    "tt"
+  ]
+}
